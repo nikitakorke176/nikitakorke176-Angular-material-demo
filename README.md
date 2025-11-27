@@ -18,20 +18,6 @@ Key Highlights:
 
 🎥 Video Demo:: https://www.linkedin.com/in/nikita-korke-8b717b2b6/
 
-🖼️ Screenshots
-
-Dashboard View
-
-
-Table View
-
-
-Form / Detail Page
-
-
-Sidebar Navigation
-
-
 You can add more screenshots as needed. Just place the images in a screenshots/ folder and reference them here.
 
 🛠️ Skills & Technologies Demonstrated
@@ -54,8 +40,11 @@ Angular CLI installed globally
 
 Installation
 git clone https://github.com/nikitakorke176/nikitakorke176-Angular-material-demo.git
+
 cd nikitakorke176-Angular-material-demo
+
 npm install
+
 ng serve
 
 
